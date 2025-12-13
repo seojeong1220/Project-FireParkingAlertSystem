@@ -14,8 +14,6 @@ IoT 기반 공공 안전 시스템입니다.
 <img width="808" height="470" alt="image" src="https://github.com/user-attachments/assets/d60efc27-165b-40d4-9db1-2524f91b4230" />
 <img width="857" height="503" alt="image" src="https://github.com/user-attachments/assets/a816d2f2-4b66-4c76-b467-06d28cd38c5a" />
 
-## 개발 기간
-- 2024.09 ~ 2024.10
 
 ## 사용 기술
 - Arduino UNO
